@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Invoice Creation",
+    "content": "Invoices are created in NetSuite under Transactions > Sales > Create Invoice"
+  },
+  {
+    "title": "Vendor Bill",
+    "content": "Vendor bills are used to record payable amounts to vendors."
+  }
+]
